@@ -1,9 +1,15 @@
 # LV² SaaS Starter
 
+[![tests](https://github.com/vitorvlinhares/saas-starter-laravel/actions/workflows/tests.yml/badge.svg)](https://github.com/vitorvlinhares/saas-starter-laravel/actions/workflows/tests.yml)
+
 A multi-tenant SaaS starter built on Laravel 12 and Inertia + React. Teams, roles, invitations, and Stripe
 billing wired end to end — meant as both a portfolio piece and a real starting point for a new product.
 
 Built by [Vitor Linhares](https://github.com/vitorvlinhares) ([LV² Tech & Strategy](https://github.com/vitorvlinhares)).
+
+![Dashboard with plan usage and recent projects](docs/screenshots/dashboard.png)
+
+![Team page with members, roles and invitations](docs/screenshots/teams.png)
 
 ## Features
 
